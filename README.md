@@ -13,10 +13,13 @@ Calcula automáticamente puntuaciones con las **reglas oficiales del Scrabble en
 
 ## Descarga Rápida (APK para Android)
 
-Puedes descargar e instalar la última versión directamente en tu teléfono Android desde la sección de **[Releases](../../releases/latest)**:
+Puedes descargar e instalar la versión optimizada (**1.2 MB**) directamente en tu teléfono Android:
 
-1. Entra a **[Releases](../../releases/latest)** y descarga `ScrabblePro-v1.0.0.apk`.
-2. Abre el archivo en tu dispositivo Android (si el sistema lo solicita, permite la instalación desde orígenes desconocidos para tu navegador o gestor de archivos).
+- **Descarga directa:** [ScrabblePro-v1.0.0.apk](https://github.com/rotsen93/ScrabblePro/raw/main/releases/ScrabblePro-v1.0.0.apk)
+- También disponible en la sección de **[Releases](https://github.com/rotsen93/ScrabblePro/releases/tag/v1.0.0)**.
+
+1. Descarga `ScrabblePro-v1.0.0.apk` en tu dispositivo Android (API 24+).
+2. Abre el archivo (si Android lo solicita, permite la instalación desde orígenes desconocidos para tu navegador o gestor de archivos).
 3. ¡Listo para jugar!
 
 ---
@@ -156,9 +159,12 @@ ScrabblePro/
 
 # Compilar el APK de depuración
 ./gradlew assembleDebug
+
+# Compilar el APK optimizado con R8 (~1.2 MB)
+./gradlew assembleRelease
 ```
 
-El APK generado quedará en `app/build/outputs/apk/debug/app-debug.apk`.
+El APK optimizado quedará en `app/build/outputs/apk/release/app-release.apk`.
 
 ---
 
